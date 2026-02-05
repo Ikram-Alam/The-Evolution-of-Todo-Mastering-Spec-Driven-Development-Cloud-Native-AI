@@ -1,6 +1,12 @@
 {
-  "name": "frontend",
-  "version": "0.1.0",
+  "name": "evolution-todo-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for The Evolution of Todo - Spec-Driven Development Demo by Ikram Alam",
+  "author": "Ikram Alam <ikram.alam@example.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ikram-Alam/The-Evolution-of-Todo-Mastering-Spec-Driven-Development-Cloud-Native-AI.git"
+  },
   "private": true,
   "scripts": {
     "dev": "next dev",

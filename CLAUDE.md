@@ -1,4 +1,8 @@
-# Claude Code Rules
+# Claude Code Rules - The Evolution of Todo Project
+
+**Project:** The Evolution of Todo: Mastering Spec-Driven Development & Cloud-Native AI  
+**Author:** Ikram Alam  
+**Repository:** [GitHub](https://github.com/Ikram-Alam/The-Evolution-of-Todo-Mastering-Spec-Driven-Development-Cloud-Native-AI)
 
 This file is generated during init for the selected agent.
 

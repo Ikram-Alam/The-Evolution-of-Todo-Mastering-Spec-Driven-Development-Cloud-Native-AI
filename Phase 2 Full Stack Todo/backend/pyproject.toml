@@ -1,7 +1,14 @@
 [project]
 name = "evolution-todo-backend"
-version = "0.1.0"
-description = "Evolution Todo API - Phase 2 Hackathon"
+version = "1.0.0"
+description = "Backend API for The Evolution of Todo - Spec-Driven Development Demo by Ikram Alam"
+authors = [
+    {name = "Ikram Alam", email = "ikram.alam@example.com"}
+]
+readme = "README.md"
+license = {text = "MIT"}
+repository = "https://github.com/Ikram-Alam/The-Evolution-of-Todo-Mastering-Spec-Driven-Development-Cloud-Native-AI"
+homepage = "https://github.com/Ikram-Alam/The-Evolution-of-Todo-Mastering-Spec-Driven-Development-Cloud-Native-AI"
 requires-python = ">=3.12"
 dependencies = [
     "fastapi[standard]>=0.115.0",

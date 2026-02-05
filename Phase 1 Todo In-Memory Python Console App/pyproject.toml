@@ -1,9 +1,14 @@
 [project]
-name = "todo-app"
-version = "0.1.0"
-description = "Todo In-Memory Python Console App"
+name = "evolution-todo-cli"
+version = "1.0.0"
+description = "Phase 1: Todo CLI App - The Evolution of Todo by Ikram Alam"
+authors = [
+    {name = "Ikram Alam", email = "ikram.alam@example.com"}
+]
 readme = "README.md"
-requires-python = ">=3.14"
+license = {text = "MIT"}
+repository = "https://github.com/Ikram-Alam/The-Evolution-of-Todo-Mastering-Spec-Driven-Development-Cloud-Native-AI"
+requires-python = ">=3.12"
 dependencies = [
     "rich>=13.0.0",
 ]

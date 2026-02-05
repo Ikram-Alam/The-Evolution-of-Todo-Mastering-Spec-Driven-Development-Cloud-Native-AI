@@ -1,3 +1,9 @@
+# The Evolution of Todo: Mastering Spec-Driven Development & Cloud-Native AI
+# Author: Ikram Alam
+# Repository: https://github.com/Ikram-Alam/The-Evolution-of-Todo-Mastering-Spec-Driven-Development-Cloud-Native-AI
+
+version: '3.8'
+
 services:
   backend:
     build:

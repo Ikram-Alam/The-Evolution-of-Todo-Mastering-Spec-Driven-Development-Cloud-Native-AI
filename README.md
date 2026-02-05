@@ -1,14 +1,28 @@
-# Evolution Todo App - Full Stack Application
+# The Evolution of Todo: Mastering Spec-Driven Development & Cloud-Native AI
 
-This is a full-stack todo application with authentication and advanced task management features. The application consists of a FastAPI backend and a Next.js frontend.
+**Created by: Ikram Alam**  
+**Repository:** [The-Evolution-of-Todo-Mastering-Spec-Driven-Development-Cloud-Native-AI](https://github.com/Ikram-Alam/The-Evolution-of-Todo-Mastering-Spec-Driven-Development-Cloud-Native-AI)
 
-## Features
+A comprehensive full-stack todo application showcasing modern development practices including Spec-Driven Development (SDD), cloud-native architecture, and AI-powered features. This project demonstrates the evolution from a simple CLI tool to a sophisticated web application with advanced task management capabilities.
 
-- **Authentication**: Secure JWT-based authentication with signup/signin
-- **Task Management**: Create, read, update, delete, and toggle completion of tasks
-- **Advanced Features**: Due dates, priorities, tags, recurrence patterns, and notifications
-- **User Preferences**: Customizable settings and themes
-- **Responsive UI**: Modern UI with shadcn/ui components
+## 🚀 Project Vision
+
+This project represents the complete journey of building a todo application using:
+- **Spec-Driven Development (SDD)** methodology
+- **Multi-phase evolution** from CLI to full-stack web app
+- **Cloud-native architecture** with containerization
+- **Modern tech stack** with FastAPI backend and Next.js frontend
+- **Advanced features** for professional task management
+
+## ✨ Features
+
+- **🔐 Authentication**: Secure JWT-based authentication with signup/signin
+- **📋 Task Management**: Create, read, update, delete, and toggle completion of tasks
+- **🎯 Advanced Features**: Due dates, priorities, tags, recurrence patterns, and notifications
+- **⚙️ User Preferences**: Customizable settings and themes
+- **📱 Responsive UI**: Modern UI with shadcn/ui components
+- **🏗️ Spec-Driven Development**: Complete specifications and documentation
+- **🐳 Containerized Deployment**: Docker and Docker Compose ready
 
 ## Prerequisites
 
@@ -20,7 +34,7 @@ This is a full-stack todo application with authentication and advanced task mana
 
 1. Navigate to the project root directory:
    ```bash
-   cd hackathon-todo-app
+   cd Hackathon-II---Todo-Spec-Driven-Development
    ```
 
 2. Start the application:
@@ -96,9 +110,51 @@ This is a full-stack todo application with authentication and advanced task mana
 - If authentication fails, check that JWT_SECRET is consistent between frontend and backend
 - For database issues, verify that PostgreSQL is running and accessible
 
-## Testing
+## 📊 Project Structure
+
+This project follows a multi-phase development approach:
+
+```
+📦 Project Root
+├── 📁 Phase 1 Todo In-Memory Python Console App/  # CLI implementation
+├── 📁 Phase 2 Full Stack Todo/                     # Web application
+├── 📁 specs/                                       # Complete specifications
+├── 📁 history/                                     # Development history & prompts
+├── 🐳 docker-compose.yml                          # Container orchestration
+├── 🧪 test_api.py                                 # API testing script
+└── 📋 README.md                                   # This file
+```
+
+## 🧪 Testing
 
 To test the API functionality, run the test script:
 ```bash
 python test_api.py
 ```
+
+## 👨‍💻 Author
+
+**Ikram Alam**
+- GitHub: [@Ikram-Alam](https://github.com/Ikram-Alam)
+- Project: [The Evolution of Todo](https://github.com/Ikram-Alam/The-Evolution-of-Todo-Mastering-Spec-Driven-Development-Cloud-Native-AI)
+
+## 🤝 Contributing
+
+This project demonstrates Spec-Driven Development methodology. Contributions are welcome!
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Follow the SDD process documented in `/specs`
+4. Commit your changes (`git commit -m 'Add some amazing feature'`)
+5. Push to the branch (`git push origin feature/amazing-feature`)
+6. Open a Pull Request
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+---
+
+⭐ **Star this repository** if you found it helpful!
+
+*Built with ❤️ using Spec-Driven Development*
